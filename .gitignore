@@ -1,0 +1,23 @@
+# Gradle / Android
+.gradle/
+.kotlin/
+build/
+**/build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local test artifacts
+shots/
+dist/
+tools/
+build_log_*.txt
+*.log
+*.hprof
+
+# OS
+.DS_Store
+Thumbs.db
