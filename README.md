@@ -6,11 +6,15 @@
 
 支持 Android 8.0 及以上。
 
-1. 打开下载页：[Releases](https://github.com/zyf2492313716-cloud/ModuReader/releases/latest)
-2. 在最新版本下面展开 **Assets**，点 `ModuReader-1.5.0.apk` 下载。
-3. 在安卓手机上打开下载好的 APK，按提示允许“安装未知应用”，装好后打开「墨读」。
+**直接下载：[ModuReader-1.5.0.apk](https://github.com/zyf2492313716-cloud/ModuReader/releases/download/v1.5.0/ModuReader-1.5.0.apk)**（在安卓手机浏览器打开这个链接，会自动开始下载）
 
-GitHub 上还有别的同名项目，认准仓库 `zyf2492313716-cloud/ModuReader`。
+如果直链没有开始下载，就手动走下面三步：
+
+1. 用安卓手机浏览器打开下载页：[Releases](https://github.com/zyf2492313716-cloud/ModuReader/releases/latest)
+2. 在 v1.5.0 下面展开 **Assets**，点 `ModuReader-1.5.0.apk`。
+3. 下载完成后点开 APK；如果提示“禁止安装未知应用”，点提示里的“设置”，打开“允许安装未知应用”后返回继续安装。
+
+认准仓库 `zyf2492313716-cloud/ModuReader`，GitHub 上还有别的同名项目，不要下错。
 
 ## 功能
 
