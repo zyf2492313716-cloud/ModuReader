@@ -2,6 +2,16 @@
 
 安卓端的日漫生肉阅读与翻译工具。OCR 在手机上本地跑，翻译可以接通义千问 MT、OpenAI 兼容接口、DeepL 等多家服务。
 
+## 下载安装
+
+支持 Android 8.0 及以上。
+
+1. 打开下载页：[Releases](https://github.com/zyf2492313716-cloud/ModuReader/releases/latest)
+2. 在最新版本下面展开 **Assets**，点 `ModuReader-1.5.0.apk` 下载。
+3. 在安卓手机上打开下载好的 APK，按提示允许“安装未知应用”，装好后打开「墨读」。
+
+GitHub 上还有别的同名项目，认准仓库 `zyf2492313716-cloud/ModuReader`。
+
 ## 功能
 
 - 本地书架：支持导入图片、ZIP、CBZ，也可以从相册、文件管理器或其他应用的分享入口直接打开
